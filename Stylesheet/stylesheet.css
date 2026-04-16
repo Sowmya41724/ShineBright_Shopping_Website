@@ -1,0 +1,163 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  background-color: #0d0d0d;
+}
+
+/* header style */
+.page-header {
+  background-color: black;
+  color: #ffffff;
+  padding: 0.75rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+}
+
+.logo-area {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.logo-img {
+  height: auto;
+  width: auto;
+  max-height: 100px;
+  max-width: 200px;
+  display: block;
+}
+
+.logo-text {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: white;
+  letter-spacing: -0.5px;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.logo-text span {
+  color: #1e293b;
+}
+
+@media (max-width: 600px) {
+  .logo-text {
+    font-size: 1.4rem;
+  }
+}
+
+.gradient-btn {
+  background: linear-gradient(270deg, #ff8c42, #ffd700, #bfff00);
+  background-size: 600% 600%;
+  color: #000;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+  animation: gradientMove 5s ease infinite;
+}
+
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.gradient-btn:hover {
+  filter: brightness(1.1);
+  box-shadow: 0 0 12px rgba(255, 215, 0, 0.6);
+}
+
+/* ----- LAYOUT: sidebar + main ----- */
+.app-container {
+  display: flex;
+  flex: 1;
+}
+
+/* -----------   Card Page -------------- */
+
+#navbar {
+  position: sticky;
+  top: 0;
+  background-color: #efbf04;
+  color: black;
+  display: flex;
+}
+
+#navbar a {
+  float: left;
+  display: block;
+  color: black;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+#navbar a:hover,
+.dropdown:hover .dropbtn {
+  background-color: black;
+  color: white;
+}
+
+.dropdown {
+  float: left;
+  overflow: hidden;
+}
+
+.dropdown .dropbtn {
+  font-size: 17px;
+  border: none;
+  outline: none;
+  color: black;
+  padding: 14px 16px;
+  background-color: inherit;
+  font-family: inherit;
+  margin: 0;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+  z-index: 1;
+}
+
+.dropdown-content a {
+  float: none;
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+}
+
+.dropdown-content a:hover {
+  background-color: #ddd;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.content {
+  padding: 16px;
+}
+
+p {
+  color: #f9f9f9;
+}
